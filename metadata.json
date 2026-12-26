@@ -1,0 +1,6 @@
+{
+  "name": "MarocBlox",
+  "description": "A family-friendly, blocky Moroccan-themed quiz adventure built for solo play and squad battles with friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
